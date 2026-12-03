@@ -1,0 +1,11 @@
+.venv/
+.git/
+reference_ai/
+output/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+.env
+docker_output/
